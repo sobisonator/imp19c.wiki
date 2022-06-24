@@ -52,6 +52,19 @@ GOODS_governorship_alcohol_produced = {
 
 1. If you're adding a source of demand that feeds into manufacturing production, find the corresponding `GOODS_governorship_produce_manufactured` effect and add an effect beneath it subtracting from the goods stockpiles that are consumed. Indent this by one more tab to indicate that it's related to the above industrial production effect.
 
+The format is as follows:
+```
+	GOODS_governorship_produce_manufactured = {
+		industry_assigned = INDUSTRY_factories_assigned_alcohol
+		amount = GOODS_governorship_alcohol_produced
+		into_stockpile = alcohol_stockpile
+	}
+		change_variable = {
+			name = grain_stockpile
+			subtract = DEMAND_grain_from_industry_alcohol
+		}
+```
+
 ## Unmet demand
 If the stockpile for a province is too low, then maluses will be applied to all dependencies.
 
