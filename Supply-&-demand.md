@@ -13,8 +13,6 @@ Modify the following files:
 
 1. If you're adding a source of demand that feeds into manufacturing production, add a malus for deficits. See below for how this works, or check examples in the code.
 
-1. 
-
 ## Unmet demand
 If the stockpile for a province is too low, then maluses will be applied to all dependencies.
 
