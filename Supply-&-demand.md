@@ -8,14 +8,24 @@ Modify the following files:
 
 1. Create a new header commented out like "### [tradegood]" for the demanded good with the tradegood name, or find an existing header for the tradegood you're modifying.
 2. If you're adding a new tradegood, add at least 1 svalue titled DEMAND_[tradegood] which contains the sum of all sources of demand for that tradegood. Remember to use the svalues defined at the head of the file rather than defining a number, so your demand can be balanced alongside the other demand types.
-3. If you're adding a source of demand that feeds into manufacturing production, add a svalue for the malus if there is a supply deficit. The format is as follows:
+3. If you're adding a source of demand that feeds into manufacturing production, add a svalue for the malus if there is a supply deficit. The format is as follows. The if & else statements are necessary to avoid dividing by 0 when a deficit is applied from an empty stockpile.
 
 ```
-DEMAND_[tradegood]_industry_[industry_name]_malus = {
-	value = DEMAND_[tradegood]_from_industry_[industry_name]
-	divide = var:[tradegood]_stockpile
-	# OPTIONAL: if your tradegood is non-essential, add a maximum malus depending on how much a deficit should be able to affect production. 
-	min = [use one of the maximum malus svalues defined in the file]
+DEMAND_grain_industry_alcohol_malus = {
+	value = DEMAND_grain_from_industry_alcohol
+	if = {
+		limit = {
+			var:grain_stockpile > 0
+		}
+		divide = var:grain_stockpile
+	}
+	else_if = {
+		limit = {
+			var:grain_stockpile = 0
+		}
+		value = deficit_malus_large
+	}
+	min = deficit_malus_large
 }
 ```
 Note the optional non-essential demand. This is useful if you are creating a demand for a high-tech good that is only available late-game and thus production can exist early-game but only reaches full efficiency late game, or if your industry can take various alternative sources of input.
