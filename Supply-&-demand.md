@@ -11,7 +11,7 @@ Modify the following files:
 
 ### common/script_values/GOODS_svalues.txt
 
-1. If you're adding a source of demand that feeds into manufacturing production, add a malus for deficits. See below for how this works, or check examples in the code.
+1. If you're adding a source of demand that feeds into manufacturing production, add a malus for deficits. See below for how this works, or check examples in the code. https://github.com/sobisonator/imp19c/wiki/Supply-&-demand#manufacturing-demand
 
 ## Unmet demand
 If the stockpile for a province is too low, then maluses will be applied to all dependencies.
