@@ -34,6 +34,10 @@ Note the optional non-essential demand. This is useful if you are creating a dem
 
 1. If you're adding a source of demand that feeds into manufacturing production, apply the malus for deficits. See below for how this works, or check examples in the code. https://github.com/sobisonator/imp19c/wiki/Supply-&-demand#manufacturing-demand
 
+### common/scripted_effects/se_ECON_goods_production.txt
+
+1. If you're adding a source of demand that feeds into manufacturing production, find the corresponding `GOODS_governorship_produce_manufactured` effect and add an effect beneath it subtracting from the goods stockpiles that are consumed.
+
 ## Unmet demand
 If the stockpile for a province is too low, then maluses will be applied to all dependencies.
 
