@@ -23,7 +23,7 @@ DEMAND_grain_industry_alcohol_malus = {
 		limit = {
 			var:grain_stockpile = 0
 		}
-		value = deficit_malus_large
+		value = deficit_malus_large # Should be 0 if the good is essential for production.
 	}
 	min = deficit_malus_large
 }
