@@ -62,6 +62,7 @@ The format is as follows:
 		change_variable = {
 			name = grain_stockpile
 			subtract = DEMAND_grain_from_industry_alcohol
+			min = 0
 		}
 ```
 
