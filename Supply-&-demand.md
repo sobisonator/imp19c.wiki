@@ -7,11 +7,22 @@ Modify the following files:
 ### common/script_values/DEMAND_svalues.txt
 
 1. Create a new header commented out like "### [tradegood]" for the demanded good with the tradegood name, or find an existing header for the tradegood you're modifying.
-2. If you're adding a new tradegood, add at least 1 svalue titled DEMAND_[tradegood] which contains the sum of all sources of demand for that tradegood.
+2. If you're adding a new tradegood, add at least 1 svalue titled DEMAND_[tradegood] which contains the sum of all sources of demand for that tradegood. Remember to use the svalues defined at the head of the file rather than defining a number, so your demand can be balanced alongside the other demand types.
+3. If you're adding a source of demand that feeds into manufacturing production, add a svalue for the malus if there is a supply deficit. The format is as follows:
+
+```
+DEMAND_[tradegood]_industry_[industry_name]_malus = {
+	value = DEMAND_[tradegood]_from_industry_[industry_name]
+	divide = var:[tradegood]_stockpile
+	# OPTIONAL: if your tradegood is non-essential, add a maximum malus depending on how much a deficit should be able to affect production. 
+	min = [use one of the maximum malus svalues defined in the file]
+}
+```
+Note the optional non-essential demand. This is useful if you are creating a demand for a high-tech good that is only available late-game and thus production can exist early-game but only reaches full efficiency late game, or if your industry can take various alternative sources of input.
 
 ### common/script_values/GOODS_svalues.txt
 
-1. If you're adding a source of demand that feeds into manufacturing production, add a malus for deficits. See below for how this works, or check examples in the code. https://github.com/sobisonator/imp19c/wiki/Supply-&-demand#manufacturing-demand
+1. If you're adding a source of demand that feeds into manufacturing production, apply the malus for deficits. See below for how this works, or check examples in the code. https://github.com/sobisonator/imp19c/wiki/Supply-&-demand#manufacturing-demand
 
 ## Unmet demand
 If the stockpile for a province is too low, then maluses will be applied to all dependencies.
