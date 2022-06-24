@@ -19,7 +19,7 @@ If the stockpile for a province is too low, then maluses will be applied to all 
 ### Manufacturing demand
 With manufacturing demand, this will be a reduction in output of the industry.
 
-The resulting productivity is equal to [current demand] / [stockpile before subtraction].
+The resulting productivity is equal to [stockpile before subtraction] / [current demand].
 
 For example: if an industry demands 100 units of Good A and the stockpile contains 92, production will decrease to 92%
 
