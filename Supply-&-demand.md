@@ -34,6 +34,20 @@ Note the optional non-essential demand. This is useful if you are creating a dem
 
 1. If you're adding a source of demand that feeds into manufacturing production, apply the malus for deficits. See below for how this works, or check examples in the code. https://github.com/sobisonator/imp19c/wiki/Supply-&-demand#manufacturing-demand
 
+The format is as follows:
+```
+GOODS_governorship_alcohol_produced = {
+	value = INDUSTRY_alcohol_factories
+	multiply = 5
+	if = { # Malus from not enough grain
+		limit = {
+			var:grain_stockpile < DEMAND_grain_from_industry_alcohol
+		}
+		multiply = DEMAND_grain_industry_alcohol_malus
+	}
+}
+```
+
 ### common/scripted_effects/se_ECON_goods_production.txt
 
 1. If you're adding a source of demand that feeds into manufacturing production, find the corresponding `GOODS_governorship_produce_manufactured` effect and add an effect beneath it subtracting from the goods stockpiles that are consumed. Indent this by one more tab to indicate that it's related to the above industrial production effect.
