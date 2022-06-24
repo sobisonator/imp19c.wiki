@@ -1,5 +1,20 @@
 # Demand
 
+## How to create a new demand
+
+Modify the following files:
+
+### common/script_values/DEMAND_svalues.txt
+
+1. Create a new header commented out like "### [tradegood]" for the demanded good with the tradegood name, or find an existing header for the tradegood you're modifying.
+2. If you're adding a new tradegood, add at least 1 svalue titled DEMAND_[tradegood] which contains the sum of all sources of demand for that tradegood.
+
+### common/script_values/GOODS_svalues.txt
+
+1. If you're adding a source of demand that feeds into manufacturing production, add a malus for deficits. See below for how this works, or check examples in the code.
+
+1. 
+
 ## Unmet demand
 If the stockpile for a province is too low, then maluses will be applied to all dependencies.
 
