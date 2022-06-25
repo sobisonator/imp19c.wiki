@@ -1,0 +1,227 @@
+<!-----
+
+You have some errors, warnings, or alerts. If you are using reckless mode, turn it off to see inline alerts.
+* ERRORs: 0
+* WARNINGs: 0
+* ALERTS: 1
+
+Conversion time: 0.607 seconds.
+
+
+Using this Markdown file:
+
+1. Paste this output into your source file.
+2. See the notes and action items below regarding this conversion run.
+3. Check the rendered output (headings, lists, code blocks, tables) for proper
+   formatting and use a linkchecker before you publish this page.
+
+Conversion notes:
+
+* Docs to Markdown version 1.0β33
+* Sat Jun 25 2022 02:30:37 GMT-0700 (PDT)
+* Source doc: imp19c production manual
+* Tables are currently converted to HTML tables.
+* This document has images: check for >>>>>  gd2md-html alert:  inline image link in generated source and store images to your server. NOTE: Images in exported zip file from Google Docs may not appear in  the same order as they do in your doc. Please check the images!
+
+
+WARNING:
+You have 12 H1 headings. You may want to use the "H1 -> H2" option to demote all headings by one level.
+
+----->
+
+
+
+# Goods
+
+Goods are produced by pops (via industries and raw extraction)
+
+
+## Values for a good, per unit:
+
+    - Weight (per unit, for shipping)
+
+
+# Services
+
+
+## Services:
+
+Produced by employment, same as goods.
+
+    Values:
+
+        - Exportable Y/N (e.g. entertainment is not; bureaucracy is)
+
+
+# Pops
+
+
+## Values for pops:
+
+    - Per goods category (e.g. food, clothing):
+
+        - Quarterly minimum required
+
+
+# States
+
+The State (ingame Area within an ingame country tag) is the smallest zone in which trade takes place.
+
+
+# Markets
+
+A market is a global trade network centred around a major power. Trade commissions are awarded to members within the same market that generated them, preferentially to all others.
+
+Federations may artificially create markets with federal laws (e.g. the German Confederation’s common market) without being tied to one power (e.g., Prussia and Austria being in the same market).
+
+
+# Producing goods
+
+Pops in every province produce goods based on their employment. One province can, and almost always will, produce more than one good.
+
+The actual amounts of goods are totted up and stored at the state level, to reduce the amount of data overhead.
+
+Various factors affect what is produced, and how much of it.
+
+
+<table>
+  <tr>
+   <td><strong>Factor</strong>
+   </td>
+   <td><strong>Goods affected</strong>
+   </td>
+   <td><strong>Effect</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>Subsistence employment % (100 - industrialisation level)
+   </td>
+   <td>Provincial base goods (the  natural resource in the province setup)
+   </td>
+   <td>Scaling:
+<p>
+At 100%, 1 unit is produced per <strong>lower strata</strong> pop.
+<p>
+At 100%, 1.5 units are produced per <strong>slave</strong> pop.
+   </td>
+  </tr>
+  <tr>
+   <td>Industrialisation %
+   </td>
+   <td>All goods produced in province
+   </td>
+   <td>+1% per % industrialisation
+   </td>
+  </tr>
+  <tr>
+   <td>Corresponding building (e.g. farm or plantation for crops, mine for minerals etc.)
+   </td>
+   <td>Provincial base goods
+   </td>
+   <td>+10% to pop output
+   </td>
+  </tr>
+  <tr>
+   <td>Filled industrialised rural jobs (from industrialisation combined with raw resource buildings) <a href="https://github.com/sobisonator/imp19c/issues/37">https://github.com/sobisonator/imp19c/issues/37</a> 
+   </td>
+   <td>Provincial base goods
+   </td>
+   <td>+1% per filled job
+   </td>
+  </tr>
+  <tr>
+   <td>Filled [Goods] factory jobs
+   </td>
+   <td>[Goods] produced by factory
+   </td>
+   <td>+1 units per filled job, as long as the factory has enough input resources
+   </td>
+  </tr>
+  <tr>
+   <td>[Goods] factory efficiency level
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+</table>
+
+
+
+# Storing goods
+
+Goods are stored at the state level. Each state has a maximum goods storage equivalent to the number of warehouses built in the state.
+
+
+# Centres of Trade & Tradezones
+
+Centres of trade are hubs for the transportation of goods, and also where orders and commissions are aggregated. A Centre of Trade is a hub toa tradezone, contained in a single province.
+
+There is always at least 1 Centre of Trade per tradezone.
+
+States will export to, and import from, their nearest Centre of Trade (two states in different tradezones may therefore share a Centre of Trade). All traderoutes are calculated between Centres of Trade. States that share the same Centre of Trade do not use a traderoute, but instead incur only a minimal, token transportation cost.
+
+Map of tradezones:
+
+
+![alt_text](images/image1.png "image_tooltip")
+
+
+All exported goods are transported FROM the Centre of Trade nearest to the exporting state, TO the Centre of Trade nearest to the importing state.
+
+Every year, the routes between all Centres of Trade are recalculated.
+
+
+# Ordering goods
+
+Goods are ordered at the tradezone level, then shared out among all its states. A tradezone collects the total demand for all goods generated by states within it and the total output of all states within it. Then it pools these resources into demand and supply and sells all surplus to other tradezones.
+
+Every quarter, tradezones submit their order for next quarter’s projected demands. They consume the goods purchased last quarter.
+
+Certain exploitative trade relationships should allow goods to be sold _over_ the surplus! So a tradezone may export goods that it does not meet its own demand for (eg colonial regions)
+
+The states with the highest wealth get their share of the tradezone pool first, then other states in descending order of wealth. The exception being that some poorer
+
+
+# Transporting goods
+
+Goods are transported between Centres of Trade
+
+Goods are ordered in states that demand them, and move towards them from states with surplus.
+
+Transporting goods consumes movement points, which are expended per state traveled based on the ratio of terrain types in the state.
+
+Below is a table of the cost added by each terrain type, which is then averaged by dividing by the number of provinces in a state. This is calculated at the start of the game and does not change, except for when infrastructure is built in a state.
+
+Movement cost includes not only the physical difficulties of getting through terrain, but also the desirability of going through it for traders.
+
+
+Infrastructure (railways) is only effective when built in <span style="text-decoration:underline;">up to half</span> of the state’s provinces. 
+
+
+# Trade laws
+
+Laws will help to define how trade operates within countries or federations.
+
+
+
+* Export focus: local tradezones are not priority purchasers of local goods.
+
+
+# Cash (AKA currency)
+
+Cash is one of the resources in Imperatrix. It represents just that: money, in whatever form like bonds, promissory notes, banknotes and coinage - as opposed to abstract wealth.
+
+
+
+* A tag’s currency always has a direct exchange rate to Wealth
+* Cash is only measured in the country scope, and represents the total amount of cash available in the country.
+    * When the State taxes financial transactions or otherwise comes into direct ownership of cash, it is converted into <span style="text-decoration:underline;">wealth </span>for the state’s use.
+
+
+## Foreign currency
+
+The State can also own stockpiles of foreign currency. No other body may own stockpiles of foreign currency.
+
+Foreign currency is tied to the tag of the origin country.
