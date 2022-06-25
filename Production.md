@@ -1,45 +1,22 @@
-<!-----
-
-You have some errors, warnings, or alerts. If you are using reckless mode, turn it off to see inline alerts.
-* ERRORs: 0
-* WARNINGs: 0
-* ALERTS: 1
-
-Conversion time: 0.607 seconds.
-
-
-Using this Markdown file:
-
-1. Paste this output into your source file.
-2. See the notes and action items below regarding this conversion run.
-3. Check the rendered output (headings, lists, code blocks, tables) for proper
-   formatting and use a linkchecker before you publish this page.
-
-Conversion notes:
-
-* Docs to Markdown version 1.0β33
-* Sat Jun 25 2022 02:30:37 GMT-0700 (PDT)
-* Source doc: imp19c production manual
-* Tables are currently converted to HTML tables.
-* This document has images: check for >>>>>  gd2md-html alert:  inline image link in generated source and store images to your server. NOTE: Images in exported zip file from Google Docs may not appear in  the same order as they do in your doc. Please check the images!
-
-
-WARNING:
-You have 12 H1 headings. You may want to use the "H1 -> H2" option to demote all headings by one level.
-
------>
-
-
-
 # Goods
 
 Goods are produced by pops (via industries and raw extraction)
 
+There are 2 broad classes of goods:
+* Raw goods
+* Manufactured goods
 
-## Values for a good, per unit:
+## Raw goods
+A list of raw goods can be found here https://github.com/sobisonator/imp19c/wiki/List-of-tradegoods#raw-goods
 
-    - Weight (per unit, for shipping)
+Raw goods are produced directly by pops, and have their output modified by RGO buildings and industrialisation (see below https://github.com/sobisonator/imp19c/wiki/Production#producing-goods)
 
+## Manufactured goods
+Manufactured goods are produced in one of two ways:
+### Factories / industries
+Factories are the main way of producing manufactured goods, and are the most efficient method.
+### Cottage industry
+By default, pops produce small numbers of manufactured goods if the required ingredients are present in a governorship.
 
 # Services
 
