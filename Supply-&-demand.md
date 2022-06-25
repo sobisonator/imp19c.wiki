@@ -59,10 +59,9 @@ The format is as follows:
 		amount = GOODS_governorship_alcohol_produced
 		into_stockpile = alcohol_stockpile
 	}
-		change_variable = {
-			name = grain_stockpile
-			subtract = DEMAND_grain_from_industry_alcohol
-			min = 0
+		GOODS_consume_industrial_demand = {
+			from_stockpile = grain_stockpile
+			demand = DEMAND_grain_from_industry_alcohol
 		}
 ```
 
