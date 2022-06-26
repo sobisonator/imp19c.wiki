@@ -2,6 +2,8 @@
 
 Manfucatured goods are broken down into three broad categories in the UI. These do not strictly limit their uses, but serve as a useful guide to separate them out.
 
+
+
 # Consumer
 
 ## Clothing
@@ -28,6 +30,8 @@ Manfucatured goods are broken down into three broad categories in the UI. These 
 
 ## Processed food
 
+
+
 # Industrial
 
 ## Motors
@@ -46,6 +50,8 @@ All alloys other than steel and bronze, for example those alloys which are used 
 ## Machine parts
 
 ## Chemicals
+
+
 
 # Military
 
