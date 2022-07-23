@@ -9,7 +9,7 @@
      Check DEMAND_svalues
 
 3. The purchase order will then be made to nearby trade zones that have an available stockpile for the goods that are in demand.
-   - How to do this...we suggested having a list of countries that is built every year in each trade zone.
+   - How to do this...we suggested having a list of countries that is built whenever territory changes in each trade zone.
 
 4. Once the order is sent the movement cost between the trade zones can be factored in along with the price of the good. This will give the final price of the order.
    - How to do this...
