@@ -1,3 +1,13 @@
+# Setting up the trade system
+At the beginning of the game, the following scripted effects run in to set up the systems on which trade depends.
+1. TRADE_setup_tradezones
+2. TRADE_update_governorship_TZs
+
+# Order of the trade system
+The trade system runs a number of scripted effects (detailed below) in a particular order.
+1. Governorships declare how many goods they have available to their local tradezone
+2. 
+
 ## Purchase Order Plan
 
 * As a general note we want to have as few things called quarterly as possible. Purchase orders will occur quarterly but
