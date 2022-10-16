@@ -12,7 +12,79 @@ The trade system runs a number of scripted effects (detailed below) in a particu
 4. Governorships get a variable saving what their revenue cut for the TZ is, after deductions for internal trade
 5. Governorships make international trades, purchasing from other countries.
 
-## Purchase Order Plan
+## Tradegood groups
+Tradegoods are split into 5 broad groups:
+### Essentials
+Paid for by all pops in equal measure
+* Grain
+* Fish
+* Livestock
+* Tropical fruit
+* Mediterranean fruit
+* Temperate fruit
+* Processed foods
+* Clothing
+* Furniture
+* Pharmaceuticals
+* Coal
+* Whale byproducts
+### Luxuries
+Paid for mostly by upper and middle strata
+* Alcohol
+* Gems
+* Opium
+* Tobacco
+* Chocolate
+* Coffee
+* Tea
+* Spices
+* Sugar
+* Luxury clothing
+* Luxury furniture
+* Glass
+* Motors
+### Business goods
+Paid for by business owners
+* Fur
+* Industrial fibres
+* Textile fibres
+* Wool
+* Silk
+* Wood
+* Stone
+* Sulphur
+* Peat
+* Tin
+* Inorganic compounds
+* Copper
+* Iron
+* Gold
+* Silver
+* Dye
+* Lead
+* Oil
+* Hardwood
+* Rubber
+* Salt
+* Electronics
+* Rare alloys
+* Construction materials
+* Steel
+* Bronze
+* Machine parts
+* Chemicals
+* Naval supplies
+* Steel ships
+* Wooden ships
+* Petrochemicals
+### Military
+Paid for by military owners
+* Early munitions
+* Late munitions
+* Early artillery
+* Late artillery
+
+## Purchase Orders
 
 * As a general note we want to have as few things called quarterly as possible. Purchase orders will occur quarterly but
 most things that support it should happen yearly or bi-yearly for performance
