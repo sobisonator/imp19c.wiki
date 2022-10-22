@@ -86,6 +86,8 @@ Paid for by military owners
 
 ## Purchase Orders
 
+At the top of `se_PURCHASE` you can find the iterators for different goods categories
+
 * As a general note we want to have as few things called quarterly as possible. Purchase orders will occur quarterly but
 most things that support it should happen yearly or bi-yearly for performance
 
