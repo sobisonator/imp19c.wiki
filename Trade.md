@@ -12,6 +12,17 @@ The trade system runs a number of scripted effects (detailed below) in a particu
 4. Governorships get a variable saving what their revenue cut for the TZ is, after deductions for internal trade
 5. Governorships make international trades, purchasing from other countries.
 
+# Trade capacity
+Every governorship has a trade capacity which determines how much it can import and export.
+In order to boost trade capacity, the governorship must build the following buildings in order of effectiveness:
+1. Ports
+2. Railway upgrades
+3. Canals
+4. Depots
+5. Commerce districts
+
+Without these, a governorship cannot export any of its goods, or import any goods from elsewhere.
+
 ## Tradegood groups
 Tradegoods are split into 5 broad groups:
 ### Essentials
