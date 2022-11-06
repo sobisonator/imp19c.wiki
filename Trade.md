@@ -5,12 +5,8 @@ At the beginning of the game, the following scripted effects run in to set up th
 
 # Order of the trade system
 The trade system runs a number of scripted effects (detailed below) in a particular order.
-1. Governorships declare how many goods they have available to their local TZ
-2. Governorships declare how many goods they have available to their country or customs union
-3. Governorships get a variable saving what their revenue cut for the country or customs union is
-3. Governorships make internal purchases, ordering from their country or customs union pool which might eat into the goods declared for the TZ
-4. Governorships get a variable saving what their revenue cut for the TZ is, after deductions for internal trade
-5. Governorships make international trades, purchasing from other countries.
+
+![](https://cdn.discordapp.com/attachments/743592778667393096/1038913184007999540/Imp19c_Internal_Trade.png)
 
 # Trade capacity
 Every governorship has a trade capacity which determines how much it can import and export.
