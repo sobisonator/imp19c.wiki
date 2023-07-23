@@ -8,3 +8,41 @@ Every coastal and river province provides +1 point to shipping control as a base
 
 ## Major ports
 Over a certain threshold, provinces can become major ports at which point they provide much greater bonuses to shipping control.
+
+## Shipping control modifiers
+
+Plus:
+Coastal
+River
+Natural harbour 
+Chokepoint
+Port buildings
+Governorship infra
+
+Minus:
+Toll rate
+
+Plus:
+Merchant community 
+
+Minus:
+Blockade
+12:17 PM
+
+Scripted list all cities over a certain minimum are trade hubs.
+
+Set variable = trade hub every quarter (and on trade.1)
+
+Get shipping income as ratio of score in tradezone out of all other ones there. Cap shipping income at actual score.
+
+Do a scripted list for each trade hub in TZ
+
+Plus: promontory
+12:22 PM
+
+Plus: hub island
+
+Plus:
+Major river
+Natural river harbour
+
