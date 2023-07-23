@@ -27,7 +27,6 @@ Merchant community
 
 Minus:
 Blockade
-12:17 PM
 
 Scripted list all cities over a certain minimum are trade hubs.
 
@@ -38,8 +37,6 @@ Get shipping income as ratio of score in tradezone out of all other ones there. 
 Do a scripted list for each trade hub in TZ
 
 Plus: promontory
-12:22 PM
-
 Plus: hub island
 
 Plus:
