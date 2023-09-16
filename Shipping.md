@@ -6,6 +6,10 @@ Your shipping control value is the amount of shipping you can profit from (harbo
 ## Base
 Every coastal and river province provides +1 point to shipping control as a baseline.
 
+## Governorship infrastructure bonus
+
+A bonus from the average infrastructure bonus per province in the governorship is granted to all provinces in that governorship. This is capped by the individual province's number of depot buildings.
+
 ## Major ports
 Over a certain threshold, provinces can become major ports at which point they provide much greater bonuses to shipping control.
 
@@ -22,11 +26,8 @@ Governorship infra
 Minus:
 Toll rate
 
-Plus:
-Merchant community 
-
 Minus:
-Blockade
+Blockade (TODO)
 
 Scripted list all cities over a certain minimum are trade hubs.
 
