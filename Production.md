@@ -7,7 +7,7 @@ There are 2 broad classes of goods:
 * Manufactured goods
 
 ## Raw goods
-A list of raw goods can be found here https://github.com/sobisonator/imp19c/wiki/List-of-tradegoods#raw-goods
+A list of raw goods can be found here https://github.com/sobisonator/imp19c/wiki/List-of-raw-tradegoods#raw-goods
 
 Raw goods are produced directly by pops, and have their output modified by RGO buildings and industrialisation (see below https://github.com/sobisonator/imp19c/wiki/Production#producing-goods)
 
