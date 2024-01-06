@@ -3,6 +3,12 @@ At the beginning of the game, the following scripted effects run in to set up th
 1. TRADE_setup_tradezones
 2. TRADE_update_governorship_TZs
 
+# Routes
+TRADE_setup_routes is called by oa_economy_setup to set up the ProvObjs containing the routes between TZs, which store the connection times.
+This creates a global list, and a list in every tradezone, of the connection times between every tradezone.
+
+The time to travel between tradezones is derived from svalues by TRADE_save_connection_time_values, and then those values are used by TRADE_update_all_route_connection_times to store the values in the trade route ProvObjs
+
 # Order of the trade system
 The trade system runs a number of scripted effects (detailed below) in a particular order.
 
