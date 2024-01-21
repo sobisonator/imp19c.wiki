@@ -11,6 +11,13 @@ A list of raw goods can be found here https://github.com/sobisonator/imp19c/wiki
 
 Raw goods are produced directly by pops, and have their output modified by RGO buildings and industrialisation (see below https://github.com/sobisonator/imp19c/wiki/Production#producing-goods)
 
+# Producing raw goods
+
+Raw goods are produced by a combination of, in order of importance:
+- Pops, who give a small bonus to production in the order of 0.0X per pop depending on the pop type
+- RGO buildings, which need pops to operate them, and give about 1 production per building as well as a huge bonus to pop production
+- Industrialisation level, which gives both a moderate bonus to pop production and raw good production
+
 ## Manufactured goods
 Manufactured goods are produced in one of two ways:
 ### Factories / industries
