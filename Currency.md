@@ -40,6 +40,7 @@ The ideal reserve ratio is lower if your reserve accumulation rate is higher, be
 At the start of the game, in most countries both the government and the pops can create money.
 
 * Pops can create money by taking out cash from banks issuing their own notes, which in turn grants wealth to the pops while increasing the amount of privately held cash.
+
 The government can create money in two ways:
 1. Issuing national debt to itself: creating new money on its own ledgers. This puts wealth directly in the government treasury equivalent to the minting value of the new cash created.
 2. Minting currency for public circulation. This adds cash to the private wealth pool and gives the pops of the country more wealth.
