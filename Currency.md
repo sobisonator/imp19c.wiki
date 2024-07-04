@@ -34,6 +34,11 @@ The ideal reserve ratio represents the minimum reserve ratio necessary to get th
 
 The ideal reserve ratio is lower if your reserve accumulation rate is higher, because you are effectively stating your intention to increase the size of your reserves, bolstering confidence in cash holders' future ability to redeem cash for metal.
 
+### Formula for ideal reserve ratio
+1 - ( ( (Precious metal accumulation rate) / (Precious metal reserve size) ) / 20 )
+Min = 0.001
+Max = 0.1
+
 ## Creating money
 ![image](https://github.com/sobisonator/imp19c/assets/38443890/9d4ca1fa-d63a-473f-9435-152b17aaea45)
 
