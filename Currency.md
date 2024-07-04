@@ -46,6 +46,8 @@ At the start of the game, in most countries both the government and the pops can
 
 * Pops can create money by taking out cash from banks issuing their own notes, which in turn grants wealth to the pops while increasing the amount of privately held cash.
 
+It is typically in the interest of governments to curtail the amount of private bank money printing, to give the government more control over the real value of the currency. A small upside to private bank money printing is the freedom to issue money to pops on-demand without government intervention.
+
 The government can create money in two ways:
 1. Issuing national debt to itself: creating new money on its own ledgers. This puts wealth directly in the government treasury equivalent to the minting value of the new cash created.
 2. Minting currency for public circulation. This adds cash to the private wealth pool and gives the pops of the country more wealth.
