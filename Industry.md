@@ -78,3 +78,32 @@ Under the DEMAND_svalue for each ingredient, include the following lines
 		add = INDUSTRY_demand_TEMPLATE_INGREDIENT
 	}
 ```
+
+### Unlock requirements in INDUSTRY_unlocked_svalues
+```
+INDUSTRY_unlocked_TEMPLATE = {
+	value = 0
+	if = {
+		limit = {
+			civic_tech >= 0 # Placeholder. Maybe reflect in the industrial_goods_buttons scripted GUI so it shows up in tooltip?
+			# invention = # Should probably be linked to inventions instead!
+		}
+		value = 1
+	}
+}
+```
+
+### Localisation string. Example: Naval supplies
+```
+# NAVAL SUPPLIES
+
+ind_naval_supplies_ingredient_copper:0 "$industry_TT_ingredient_p1$copper$industry_TT_ingredient_p2$naval_supplies_copper$industry_TT_ingredient_p3$naval_supplies_production_copper$industry_TT_ingredient_p4$naval_supplies_copper$industry_TT_ingredient_p5$"
+
+ind_naval_supplies_ingredient_bronze:0 "$industry_TT_ingredient_p1$bronze$industry_TT_ingredient_p2$naval_supplies_bronze$industry_TT_ingredient_p3$naval_supplies_production_bronze$industry_TT_ingredient_p4$naval_supplies_bronze$industry_TT_ingredient_p5$"
+
+ind_naval_supplies_ingredient_steel:0 "$industry_TT_ingredient_p1$steel$industry_TT_ingredient_p2$naval_supplies_steel$industry_TT_ingredient_p3$naval_supplies_production_steel$industry_TT_ingredient_p4$naval_supplies_steel$industry_TT_ingredient_p5$"
+
+ind_naval_supplies_ingredient_industrial_fibres:0 "$industry_TT_ingredient_p1$industrial_fibres$industry_TT_ingredient_p2$naval_supplies_industrial_fibres$industry_TT_ingredient_p3$naval_supplies_production_industrial_fibres$industry_TT_ingredient_p4$naval_supplies_industrial_fibres$industry_TT_ingredient_p5$"
+
+PROVWINDOW_GOV_NAVAL_SUPPLIES_PRODUCED_TT:0 "#L #T Naval supplies Industry#!#!	$industry_TT_p1$naval_supplies$industry_TT_p2$naval_supplies$industry_TT_p3$naval_supplies$industry_TT_p4$naval_supplies$industry_TT_p5$naval_supplies$industry_TT_p6$					$ind_naval_supplies_ingredient_copper$					$ind_naval_supplies_ingredient_bronze$					$ind_naval_supplies_ingredient_steel$				$ind_naval_supplies_ingredient_industrial_fibres$				$industry_TT_p7$naval_supplies$industry_TT_p8$naval_supplies$industry_TT_p9$naval_supplies$industry_TT_p10$naval_supplies$industry_TT_p11$"
+```
